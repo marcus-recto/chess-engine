@@ -25,6 +25,9 @@ void printBoard(uint64_t board);
  * ---------------------------------------------------------------------------------------------------- */
 
 int main(void) {
+    char *name = "Iced Tea";
+    int version[3] = {0, 0, 1};
+    printf("%s v%d.%d.%d\n", name, version[0], version[1], version[2]); 
     printBoard(pieces);
     return 0;
 }
